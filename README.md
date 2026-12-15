@@ -42,7 +42,7 @@ I'm a Computer Science student passionate about software development, web techno
 
 ### 🌐 Connect With Me
 - **LinkedIn:**https://www.linkedin.com/in/kosana-haneesha-731540387?utm_source=share_via&utm_content=profile&utm_medium=member_android
-- **GitHub:**
+- **GitHub:**https://github.com/haneesha-kosana
 - **Email:** haneeshakosana@gmail.com
 
 ---
